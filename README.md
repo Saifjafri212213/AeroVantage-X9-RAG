@@ -70,7 +70,9 @@ Expected answers were checked against the manual. The second run reused the data
 
 ## Execution output
 
-![Rendered console transcript](output.png)
+The screenshot shows the standard output from `python offline_evaluate.py` opened in TextEdit. Each result includes its source pages. An empty list means the manual did not provide an answer.
+
+![Five offline evaluation results with source pages 12, 29 and 44 and two missing answers](https://github.com/user-attachments/assets/fa38cd79-e11c-4d03-8285-490c6008746e)
 
 ## Optional LangChain and Gemini version
 
